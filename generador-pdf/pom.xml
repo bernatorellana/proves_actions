@@ -137,7 +137,7 @@
 
       <!-- Copia el jar a la carpeta del projecte -->
 
-		<plugin>
+		<!--plugin>
 		  <artifactId>maven-antrun-plugin</artifactId>
 		  <version>3.1.0</version>
 		  <executions>
@@ -145,10 +145,8 @@
 			  <phase>package</phase>
 			  <configuration>
 				<target>
-				  <!-- Move the JAR to the project root or another folder -->
 				  <move file="${project.build.directory}/${project.build.finalName}-all.jar" 
 						tofile="${project.basedir}/dist/${project.build.finalName}-all.jar" />
-				  <!-- Delete everything else inside target/ -->
 				  <delete includeemptydirs="true">
 					<fileset dir="${project.build.directory}" includes="**/*" />
 				  </delete>
@@ -159,7 +157,7 @@
 			  </goals>
 			</execution>
 		  </executions>
-		</plugin>
+		</plugin-->
 
     </plugins>
   
