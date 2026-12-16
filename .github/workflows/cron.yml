@@ -3,7 +3,7 @@ name: Revisió setmanal
 on:
   schedule:
     # Cada dilluns a les 6:17 UTC (minut, hora, dia del mes, mes, dia de la setmana)
-    - cron: '0,5,10,15,20,25,30,35,40,45,50,55 * * * *'
+    - cron: '0-59/5 * * * *'
   workflow_dispatch:
 
 jobs:
